@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package letgo;
+
+option go_package = "letgo/proto;conditionpb";
+
+service ConditionService {
+  rpc Evaluate (ConditionRequest) returns (ConditionResponse);
+}
+
+message ConditionRequest {
+  int32 number = 1;
+  bool enabled = 2;
+}
+
+message ConditionResponse {
+  bool result = 1;
+}
