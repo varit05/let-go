@@ -1,0 +1,4 @@
+.cache/
+.gocache/
+gen/
+proto/*.pb.go
